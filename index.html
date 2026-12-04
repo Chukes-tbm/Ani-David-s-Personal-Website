@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Website</title>
+</head>
+
+<body>
+
+    <!-- STUDENT DETAILS -->
+    <div>
+        <h2>Group: 7</h2>
+        <h2>Name: ANI DAVID TOBECHUKWU</h2>
+        <h2>Matric No.: 25/0166</h2>
+    </div>
+
+    <hr>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🔥🔥Group 7🔥🔥</h1>
+        <p>Get to know more about us!</p>
+    </header>
+
+    <!-- NAVIGATION / INTERNAL LINKS -->
+    <nav>
+        <a href="#about">About Me</a> |
+        <a href="#hobbies">Our Hobbies</a> |
+        <a href="#family">CAF FC</a> |
+        <a href="#contact">Contact Us</a> |
+        <a href="#asss">Group Seven Members</a> |
+        <a href="about.html">About This Page</a>
+    </nav>
+
+    <hr>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT ME -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! Welcome to our website.
+                We obviously did not use AI to make this because AI wouldn't write this, right?!
+            </p>
+
+            <p>
+                Hi, I'm Ani David Tobechukwu. I was head boy of Maverick College in Ibadan. I played chess, and I love watching anime.
+                Click this to watch my video ---> <a href="#video">My Video</a>
+                We enjoy gaming, sports and learning new things.
+            </p>
+
+            <img src="photo.jpg"
+                 width="200"
+                 height="200"
+                 alt="Anime character with black hair holding a sword">
+
+        </section>
+
+        <hr>
+
+        <!-- ORDERED AND UNORDERED LISTS -->
+        <section id="hobbies">
+            <h2>Our Hobbies and Interests</h2>
+
+            <h3>Our Skills</h3>
+
+            <ol>
+                <li>Playing Chess</li>
+                <li>Leading a Team (Head Boy)</li>
+                <li>Mathematics</li>
+            </ol>
+
+            <h3>Our Interests</h3>
+
+            <ul>
+                <li>Chess</li>
+                <li>Anime</li>
+                <li>Education</li>
+                <li>Technology</li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- FOOD TABLE -->
+        <section id="family">
+            <h2>CAF FC</h2>
+
+            <table border="1">
+
+                <caption>Favourite Caf food</caption>
+
+                <thead>
+                    <tr>
+                        <th>S/N</th>
+                        <th>Name</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Amala</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Boiled Plantain</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Jollof Spaghetti</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- MEDIA -->
+        <section id="media">
+            <h2>MEDIA</h2>
+
+            <h3 id="video">My Video</h3>
+
+            <video width="500" controls>
+                <source src="myvideo.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <h3>My Audio</h3>
+
+            <audio controls>
+                <source src="mysound.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+        </section>
+
+        <hr>
+
+        <!-- HTML CHARACTERS -->
+        <section id="characters">
+            <h2>HTML Special Characters</h2>
+            <p> For soaking garri: </p>
+
+            <p>Less than: &lt;</p>
+            <p>Greater than: &gt;</p>
+            <p>Ampersand: &amp;</p>
+            <p>Copyright: &copy;</p>
+            <p>Registered: &reg;</p>
+
+        </section>
+
+        <hr>
+
+        <!-- FORM -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p> For ads and promos, we no go disappoint </p>
+
+            <form>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password">
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+
+                <br><br>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <br><br>
+
+                <p>What do you enjoy?</p>
+
+                <input type="checkbox" id="gaming" name="interest" value="gaming">
+                <label for="gaming">Gaming</label>
+
+                <input type="checkbox" id="sports" name="interest" value="sports">
+                <label for="sports">Sports</label>
+
+                <br><br>
+
+                <label for="message">Your Message:</label>
+                <br>
+
+                <textarea id="message" name="message"
+                          rows="5" cols="30"
+                          placeholder="Write your message here"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear">
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- GROUP MEMBERS -->
+        <section id="asss">
+            <h2>Group Seven Members</h2>
+
+            <table border="4">
+                <tr>
+                    <th>🌟NAME🔥</th>
+                    <th>MATRIC NUMBER</th>
+                    <th>⚠️⚠️</th>
+                </tr>
+
+                <tr>
+                    <td>ANIKE DIVINE SOMTOCHUKUWU</td>
+                    <td>26/0741</td>
+                    <td>😎🐐✝️</td>
+                </tr>
+
+                <tr>
+                    <td>ANASONYE KELECHI SAMUEL</td>
+                    <td>26/0593</td>
+                    <td>⚽🔃🔃</td>
+                </tr>
+
+                <tr>
+                    <td>ANABRABA NGO SAMUEL WILSON</td>
+                    <td>26/0410</td>
+                    <td>~⚽➖</td>
+                </tr>
+
+                <tr>
+                    <td>ARIKPO OBOL DAVID OFEM</td>
+                    <td>26/0416</td>
+                    <td>🤔⁉️</td>
+                </tr>
+
+                <tr>
+                    <td>ANYANWU BENEDICT IFECHUKWU</td>
+                    <td>26/0142</td>
+                    <td>🐕‍🦺🫏👩‍🏭</td>
+                </tr>
+
+                <tr>
+                    <td>ANI DAVID TOBECHUKWU</td>
+                    <td>25/0166</td>
+                    <td>😎💯📖</td>
+                </tr>
+            </table>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 My Personal Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
